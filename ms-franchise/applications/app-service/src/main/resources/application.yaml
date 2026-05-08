@@ -1,0 +1,46 @@
+server:
+  port: 8080
+spring:
+  application:
+    name: "practicaBackend"
+  devtools:
+    add-properties: false
+  r2dbc:
+    postgresql:
+      host: ${DB_HOST:localhost}
+      port: ${DB_PORT:5433}
+  sql:
+    init:
+      mode: never
+  profiles:
+    include: null
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "health,prometheus"
+  endpoint:
+    health:
+      probes:
+        enabled: true
+logging:
+  file:
+    name: "logs/app-service.log"
+  level:
+    root: INFO
+    org.springframework.r2dbc: DEBUG
+    io.r2dbc.postgresql: DEBUG
+    io.r2dbc.pool: DEBUG
+    co.com.bancolombia: DEBUG
+cors:
+  allowed-origins: "http://localhost:4200,http://localhost:8080"
+adapter:
+  sqs:
+    region: ${AWS_REGION:us-east-1}
+    endpoint: ${SQS_ENDPOINT:http://localhost:4566}
+    queueUrl: ${SQS_QUEUE_URL:http://localhost:4566/000000000000/product-created-queue}
+aws:
+  accessKeyId: "test"
+  secretAccessKey: "test"
+  dynamodb:
+    endpoint: "http://localhost:8000"

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/applications/app-service/ms-audit.app-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/applications/app-service/ms-audit.app-service.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/infrastructure/driven-adapters/dynamo-db/ms-audit.dynamo-db.main.iml" filepath="$PROJECT_DIR$/.idea/modules/infrastructure/driven-adapters/dynamo-db/ms-audit.dynamo-db.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/infrastructure/helpers/metrics/ms-audit.metrics.main.iml" filepath="$PROJECT_DIR$/.idea/modules/infrastructure/helpers/metrics/ms-audit.metrics.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/domain/model/ms-audit.model.main.iml" filepath="$PROJECT_DIR$/.idea/modules/domain/model/ms-audit.model.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/infrastructure/entry-points/reactive-web/ms-audit.reactive-web.main.iml" filepath="$PROJECT_DIR$/.idea/modules/infrastructure/entry-points/reactive-web/ms-audit.reactive-web.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/infrastructure/entry-points/sqs-listener/ms-audit.sqs-listener.main.iml" filepath="$PROJECT_DIR$/.idea/modules/infrastructure/entry-points/sqs-listener/ms-audit.sqs-listener.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/infrastructure/driven-adapters/sqs-sender/ms-audit.sqs-sender.main.iml" filepath="$PROJECT_DIR$/.idea/modules/infrastructure/driven-adapters/sqs-sender/ms-audit.sqs-sender.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/domain/usecase/ms-audit.usecase.main.iml" filepath="$PROJECT_DIR$/.idea/modules/domain/usecase/ms-audit.usecase.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/applications/app-service/practicaBackend.app-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/applications/app-service/practicaBackend.app-service.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/infrastructure/helpers/metrics/practicaBackend.metrics.main.iml" filepath="$PROJECT_DIR$/.idea/modules/infrastructure/helpers/metrics/practicaBackend.metrics.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/domain/model/practicaBackend.model.main.iml" filepath="$PROJECT_DIR$/.idea/modules/domain/model/practicaBackend.model.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/infrastructure/driven-adapters/r2dbc-postgresql/practicaBackend.r2dbc-postgresql.main.iml" filepath="$PROJECT_DIR$/.idea/modules/infrastructure/driven-adapters/r2dbc-postgresql/practicaBackend.r2dbc-postgresql.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/infrastructure/entry-points/reactive-web/practicaBackend.reactive-web.main.iml" filepath="$PROJECT_DIR$/.idea/modules/infrastructure/entry-points/reactive-web/practicaBackend.reactive-web.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/infrastructure/driven-adapters/sqs-sender/practicaBackend.sqs-sender.main.iml" filepath="$PROJECT_DIR$/.idea/modules/infrastructure/driven-adapters/sqs-sender/practicaBackend.sqs-sender.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/domain/usecase/practicaBackend.usecase.main.iml" filepath="$PROJECT_DIR$/.idea/modules/domain/usecase/practicaBackend.usecase.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/proyecto.iml" filepath="$PROJECT_DIR$/.idea/proyecto.iml" />
+    </modules>
+  </component>
+</project>
